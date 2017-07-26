@@ -2,7 +2,6 @@
 
 - CLI and SDK source code are in the same repo
   - POR is that the merged repo be the `sdk` repo, but it could also be `cli`, or possibly something else
-
 - Merge master (2.1) branches into the same repo
   - Going forward, the same branches should be used for development and there shouldn't be any integration between CLI & SDK
   - Servicing branches (2.0 and prior) will not be merged
