@@ -10,6 +10,7 @@
   - Initially, code from SDK and CLI will live in separate top-level folders of the merged repo and will maintain their separate build systems
   - Top level build script will build the SDK and then the CLI repo
   - CLI should be updated to pick up locally built version of the SDK instead of obtaining it via NuGet package
+  - Merge stage 0 for SDK and CLI (don't download twice)
   - Future (possibly near future): merge build systems
 - Setup CI (Jenkins) and build definitions (TFS) for merged repo
   - SDK build definitions will no longer be needed, as they only serve to produce artifacts consumed by the CLI
